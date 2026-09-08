@@ -2,7 +2,7 @@
 
 ## 📌 Dashboard Preview
 
-![Sales Performance Dashboard](Dashboard/Dashboard%20Screenshot.png)
+![Sales Performance dashboard](dashboard/dashboard%20Screenshot.png)
 
 ## Project Overview
 

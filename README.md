@@ -1,5 +1,9 @@
 # 📊 Sales Analytics Dashboard using Microsoft Power BI
 
+## 📌 Dashboard Preview
+
+![Sales Performance Dashboard](Dashboard/Dashboard%20Screenshot.png)
+
 ## Project Overview
 
 This project is an interactive Sales Analytics Dashboard created using Microsoft Power BI.
